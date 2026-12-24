@@ -1,0 +1,1 @@
+{"base_url":"https://api.openai.com/v1","chunk_size":800,"docs":["examples/handbook.md","examples/pricing.csv"],"model":"gpt-4o-mini","name":"Acme Support Agent","overlap":100,"system_prompt":"You are a support agent. Answer using only the provided documents and cite sources.","top_k":4}
